@@ -1,0 +1,1481 @@
+{
+  "generatedAt": "2026-07-25T02:00:14.492Z",
+  "scope": "Curated NYC restaurants with scores of 8.0 or higher",
+  "method": "Location-verified Resy directory matches, active OpenTable pages, and official alternate booking channels",
+  "resy": [
+    {
+      "name": "HOJOKBAN NYC",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 10,
+      "resyId": "59064",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/hojokban",
+      "verifiedTitle": "Hojokban NYC",
+      "verifiedAddress": "128 Madison Ave, New York, NY, 10016"
+    },
+    {
+      "name": "Jongro BBQ",
+      "city": "New York, NY",
+      "neighborhood": "Koreatown, Manhattan",
+      "score": 9.9,
+      "resyId": "80115",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/jongro-bbq",
+      "verifiedTitle": "Jongro BBQ",
+      "verifiedAddress": "22 W 32nd St, New York, NY, 10001"
+    },
+    {
+      "name": "Mojo East",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side, Manhattan",
+      "score": 9.9,
+      "resyId": "89214",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/mojo-east",
+      "verifiedTitle": "Mojo East",
+      "verifiedAddress": "85 Stanton Street, New York, NY, 10002"
+    },
+    {
+      "name": "Thai Diner",
+      "city": "New York, NY",
+      "neighborhood": "Nolita",
+      "score": 9.9,
+      "resyId": "49453",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/thai-diner",
+      "verifiedTitle": "Thai Diner",
+      "verifiedAddress": "186 Mott St, New York, NY, 10012"
+    },
+    {
+      "name": "Her Name is Han",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South, Manhattan",
+      "score": 9.8,
+      "resyId": "1010",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/her-name-is-han",
+      "verifiedTitle": "Her Name is Han",
+      "verifiedAddress": "17 E 31st St, New York, NY, 10016"
+    },
+    {
+      "name": "Madame Vo",
+      "city": "New York, NY",
+      "neighborhood": "East Village, Manhattan",
+      "score": 9.8,
+      "resyId": "2352",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/madame-vo-nyc",
+      "verifiedTitle": "Madame Vo NYC",
+      "verifiedAddress": "212 East 10th St, New York, NY, 10003"
+    },
+    {
+      "name": "C as in Charlie",
+      "city": "New York, NY",
+      "neighborhood": "NoHo, Manhattan",
+      "score": 9.7,
+      "resyId": "65387",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/c-as-in-charlie",
+      "verifiedTitle": "C as in Charlie",
+      "verifiedAddress": "5 Bleeker St, New York, NY, 10012"
+    },
+    {
+      "name": "4 Charles Prime Rib",
+      "city": "New York, NY",
+      "neighborhood": "West Village",
+      "score": 9.6,
+      "resyId": "834",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/4-charles-prime-rib",
+      "verifiedTitle": "4 Charles Prime Rib",
+      "verifiedAddress": "4 Charles St, New York, NY, 10014"
+    },
+    {
+      "name": "Yori and Sool",
+      "city": "New York, NY",
+      "neighborhood": "Kips Bay, Manhattan",
+      "score": 9.6,
+      "resyId": "65463",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/Yori-and-Sool",
+      "verifiedTitle": "Yori and Sool",
+      "verifiedAddress": "517 2nd Ave, New York, NY, 10016"
+    },
+    {
+      "name": "Meju",
+      "city": "New York, NY",
+      "neighborhood": "Long Island City, Queens",
+      "score": 9.5,
+      "resyId": "79842",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/meju",
+      "verifiedTitle": "Meju",
+      "verifiedAddress": "528 49th Ave, Long Island City, NY, 11101"
+    },
+    {
+      "name": "Pocha 32",
+      "city": "New York, NY",
+      "neighborhood": "Koreatown, Manhattan",
+      "score": 9.5,
+      "resyId": "78400",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/pocha-32",
+      "verifiedTitle": "Pocha 32",
+      "verifiedAddress": "15W 32nd St , 2nd Flr, New York, NY, 10001"
+    },
+    {
+      "name": "Pranakhon",
+      "city": "New York, NY",
+      "neighborhood": "Greenwich Village",
+      "score": 9.5,
+      "resyId": "66711",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/pranakhon",
+      "verifiedTitle": "PRANAKHON",
+      "verifiedAddress": "88 University Pl, New York, NY, 10003"
+    },
+    {
+      "name": "Hi-Collar",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 9.4,
+      "resyId": "3631",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/hi-collar",
+      "verifiedTitle": "Hi-Collar",
+      "verifiedAddress": "231 E 9TH ST, New York, NY, 10003"
+    },
+    {
+      "name": "Yamada",
+      "city": "New York, NY",
+      "neighborhood": "Chinatown, Manhattan",
+      "score": 9.4,
+      "resyId": "77405",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/yamada",
+      "verifiedTitle": "Yamada",
+      "verifiedAddress": "16 Elizabeth St, New York, NY, 10013"
+    },
+    {
+      "name": "HOWOO",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 9.3,
+      "resyId": "86696",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/howoo-ny",
+      "verifiedTitle": "HOWOO",
+      "verifiedAddress": "7 E 31st St, New York, NY, 10016"
+    },
+    {
+      "name": "Theodora",
+      "city": "New York, NY",
+      "neighborhood": "Fort Greene",
+      "score": 9.3,
+      "resyId": "73589",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/theodora",
+      "verifiedTitle": "Theodora",
+      "verifiedAddress": "7 Greene Ave, Brooklyn, NY, 11238"
+    },
+    {
+      "name": "Thirteen Water",
+      "city": "New York, NY",
+      "neighborhood": "Alphabet City",
+      "score": 9.3,
+      "resyId": "59903",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/thirteen-water",
+      "verifiedTitle": "Thirteen Water",
+      "verifiedAddress": "208 E 7th St, New York, NY, 10009"
+    },
+    {
+      "name": "Thirteen Water West",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 9.3,
+      "resyId": "83462",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/thirteen-water-west",
+      "verifiedTitle": "Thirteen Water West",
+      "verifiedAddress": "366 W 30th St, New York, NY, 10001-2704"
+    },
+    {
+      "name": "Saga",
+      "city": "New York, NY",
+      "neighborhood": "Financial District",
+      "score": 9.2,
+      "resyId": "52855",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/saga-ny",
+      "verifiedTitle": "Saga",
+      "verifiedAddress": "70 Pine St, New York, NY, 10005"
+    },
+    {
+      "name": "Umeko",
+      "city": "New York, NY",
+      "neighborhood": "South Village",
+      "score": 9.2,
+      "resyId": "94947",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/umeko",
+      "verifiedTitle": "Umeko",
+      "verifiedAddress": "63 Downing St, New York, NY, 10014"
+    },
+    {
+      "name": "da Toscano",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 9.1,
+      "resyId": "8568",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/da-toscano",
+      "verifiedTitle": "da Toscano",
+      "verifiedAddress": "49 West 44th Street, New York, NY, 10036"
+    },
+    {
+      "name": "Piccola Cucina Estiatorio",
+      "city": "New York, NY",
+      "neighborhood": "SoHo",
+      "score": 9.1,
+      "resyId": "93376",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/piccola-cucina-estiatorio-tapas",
+      "verifiedTitle": "Piccola Cucina Estiatorio",
+      "verifiedAddress": "75 Thompson street, New York, NY, 10012"
+    },
+    {
+      "name": "Ramen By Ra",
+      "city": "New York, NY",
+      "neighborhood": "Bowery",
+      "score": 9.1,
+      "resyId": "79848",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/ramen-by-ra",
+      "verifiedTitle": "Ramen By Ra",
+      "verifiedAddress": "70 East 1st Street, New York, NY, 10003"
+    },
+    {
+      "name": "Sushi Kaito",
+      "city": "New York, NY",
+      "neighborhood": "Lincoln Square",
+      "score": 9.1,
+      "resyId": "78882",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sushi-kaito",
+      "verifiedTitle": "Sushi Kaito",
+      "verifiedAddress": "244 W 72nd St, New York, NY, 10023"
+    },
+    {
+      "name": "TAKEDA",
+      "city": "New York, NY",
+      "neighborhood": "Central Park West",
+      "score": 9.1,
+      "resyId": "10335",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/takeda",
+      "verifiedTitle": "TAKEDA",
+      "verifiedAddress": "6 Murray St, New York, NY, 10007"
+    },
+    {
+      "name": "Taverna Di Bacco",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side",
+      "score": 9.1,
+      "resyId": "65830",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/taverna-di-bacco",
+      "verifiedTitle": "Taverna Di Bacco",
+      "verifiedAddress": "175 Ludlow St, New York, NY, 10002"
+    },
+    {
+      "name": "The Four Horsemen",
+      "city": "New York, NY",
+      "neighborhood": "Williamsburg",
+      "score": 9.1,
+      "resyId": "2492",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/the-four-horsemen",
+      "verifiedTitle": "The Four Horsemen",
+      "verifiedAddress": "295 Grand St, Brooklyn, NY, 11211"
+    },
+    {
+      "name": "Torien",
+      "city": "New York, NY",
+      "neighborhood": "NoHo",
+      "score": 9.1,
+      "resyId": "7318",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/torien",
+      "verifiedTitle": "Torien",
+      "verifiedAddress": "292 Elizabeth St, New York, NY, 10012"
+    },
+    {
+      "name": "Marcel 945 Madison",
+      "city": "New York, NY",
+      "neighborhood": "Lenox Hill",
+      "score": 9,
+      "resyId": "95316",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/marcel",
+      "verifiedTitle": "Marcel 945 Madison",
+      "verifiedAddress": "945 Madison Ave, New York, NY, 10021"
+    },
+    {
+      "name": "Shinn West",
+      "city": "New York, NY",
+      "neighborhood": "Hell's Kitchen",
+      "score": 9,
+      "resyId": "72992",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/shinn-west",
+      "verifiedTitle": "Shinn West",
+      "verifiedAddress": "525 W 53rd St, New York, NY, 10019"
+    },
+    {
+      "name": "Tsumo Omakase",
+      "city": "New York, NY",
+      "neighborhood": "Rose Hill",
+      "score": 9,
+      "resyId": "77917",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/tsumo",
+      "verifiedTitle": "TSUMO",
+      "verifiedAddress": "132 East 28th Street, New York, NY, 10016"
+    },
+    {
+      "name": "Kanyakumari",
+      "city": "New York, NY",
+      "neighborhood": "Union Square",
+      "score": 8.9,
+      "resyId": "79041",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/kanyakumari",
+      "verifiedTitle": "Kanyakumari",
+      "verifiedAddress": "20 E 17th St, New York, NY, 10003"
+    },
+    {
+      "name": "Lilia",
+      "city": "New York, NY",
+      "neighborhood": "Williamsburg",
+      "score": 8.9,
+      "resyId": "418",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/lilia",
+      "verifiedTitle": "Lilia",
+      "verifiedAddress": "567 Union Ave, Brooklyn, NY, 11211"
+    },
+    {
+      "name": "St. Anselm",
+      "city": "New York, NY",
+      "neighborhood": "Williamsburg",
+      "score": 8.9,
+      "resyId": "32467",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/st-anselm",
+      "verifiedTitle": "St. Anselm",
+      "verifiedAddress": "355 Metropolitan Ave, Brooklyn, NY, 11211"
+    },
+    {
+      "name": "Tuome",
+      "city": "New York, NY",
+      "neighborhood": "Alphabet City",
+      "score": 8.9,
+      "resyId": "6610",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/tuome",
+      "verifiedTitle": "Tuome",
+      "verifiedAddress": "536 E 5th St, New York, NY, 10009"
+    },
+    {
+      "name": "Chada NYC",
+      "city": "New York, NY",
+      "neighborhood": "South Village",
+      "score": 8.8,
+      "resyId": "86588",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/chada-ny",
+      "verifiedTitle": "CHADA",
+      "verifiedAddress": "260 6th Ave, New York, NY, 10014"
+    },
+    {
+      "name": "Ha's Snack Bar",
+      "city": "New York, NY",
+      "neighborhood": "Bowery",
+      "score": 8.8,
+      "resyId": "85855",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/has-snack-bar",
+      "verifiedTitle": "Ha's Snack Bar",
+      "verifiedAddress": "297 Broome St, New York, NY, 10002"
+    },
+    {
+      "name": "Raoul's",
+      "city": "New York, NY",
+      "neighborhood": "SoHo",
+      "score": 8.8,
+      "resyId": "7241",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/raoulsrestaurant",
+      "verifiedTitle": "Raoul's",
+      "verifiedAddress": "180 Prince Street, New York, NY, 10012"
+    },
+    {
+      "name": "Ume",
+      "city": "New York, NY",
+      "neighborhood": "Williamsburg",
+      "score": 8.8,
+      "resyId": "36113",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/ume",
+      "verifiedTitle": "Ume",
+      "verifiedAddress": "237 Kent Ave, Brooklyn, NY, 11249"
+    },
+    {
+      "name": "Borgo",
+      "city": "New York, NY",
+      "neighborhood": "Rose Hill",
+      "score": 8.7,
+      "resyId": "84290",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/borgo",
+      "verifiedTitle": "Borgo",
+      "verifiedAddress": "124 E 27th St, New York, NY, 10016"
+    },
+    {
+      "name": "Cervo's",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side",
+      "score": 8.7,
+      "resyId": "1385",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/cervos",
+      "verifiedTitle": "Cervo’s",
+      "verifiedAddress": "43 Canal St, New York, NY, 10002"
+    },
+    {
+      "name": "Forsythia",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side",
+      "score": 8.7,
+      "resyId": "27809",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/forsythia",
+      "verifiedTitle": "Forsythia",
+      "verifiedAddress": "9 Stanton Street, New York, NY, 10002"
+    },
+    {
+      "name": "LaRina Pastificio",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.7,
+      "resyId": "611",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/larina",
+      "verifiedTitle": "LaRina Pastificio & Vino",
+      "verifiedAddress": "387 Myrtle Ave, Brooklyn, NY, 11205"
+    },
+    {
+      "name": "SEA by Jungsik",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.7,
+      "resyId": "80440",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sea",
+      "verifiedTitle": "SEA by Jungsik",
+      "verifiedAddress": "151 W 30th St, New York, NY, 10001"
+    },
+    {
+      "name": "Sofreh",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.7,
+      "resyId": "27154",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sofreh",
+      "verifiedTitle": "Sofreh",
+      "verifiedAddress": "75 St Marks Ave, Brooklyn, NY, 11217"
+    },
+    {
+      "name": "Blue Blossom",
+      "city": "New York, NY",
+      "neighborhood": "Garment District",
+      "score": 8.6,
+      "resyId": "86920",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/blue-blossom",
+      "verifiedTitle": "Blue Blossom",
+      "verifiedAddress": "108 W 39th St, New York, NY, 10018"
+    },
+    {
+      "name": "COQODAQ",
+      "city": "New York, NY",
+      "neighborhood": "Flatiron",
+      "score": 8.6,
+      "resyId": "76033",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/coqodaq",
+      "verifiedTitle": "COQODAQ",
+      "verifiedAddress": "12 E 22nd Street, New York, NY, 10010"
+    },
+    {
+      "name": "Hatsu Omakase",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 8.6,
+      "resyId": "86947",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/hatsu",
+      "verifiedTitle": "Hatsu",
+      "verifiedAddress": "133 E 4th St, New York, NY, 10003"
+    },
+    {
+      "name": "Le Coucou",
+      "city": "New York, NY",
+      "neighborhood": "Lower Manhattan",
+      "score": 8.6,
+      "resyId": "8303",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/le-coucou",
+      "verifiedTitle": "Le Coucou",
+      "verifiedAddress": "138 Lafayette St, New York, NY, 10013"
+    },
+    {
+      "name": "Lord's",
+      "city": "New York, NY",
+      "neighborhood": "South Village",
+      "score": 8.6,
+      "resyId": "65228",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/lords",
+      "verifiedTitle": "Lord's",
+      "verifiedAddress": "506 LaGuardia Pl, New York, NY, 10012"
+    },
+    {
+      "name": "Mitr Thai",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.6,
+      "resyId": "74605",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/mitr-thai",
+      "verifiedTitle": "Mitr Thai",
+      "verifiedAddress": "37 West 46th St, New York, NY, 10036"
+    },
+    {
+      "name": "Mokyo",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 8.6,
+      "resyId": "38941",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/mokyo",
+      "verifiedTitle": "MOKYO",
+      "verifiedAddress": "109 St Marks Pl, New York, NY, 10009"
+    },
+    {
+      "name": "Samwoojung",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.6,
+      "resyId": "72866",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/samwoojung",
+      "verifiedTitle": "Samwoojung",
+      "verifiedAddress": "138 West 32nd St, New York, NY, 10001"
+    },
+    {
+      "name": "Atoboy",
+      "city": "New York, NY",
+      "neighborhood": "Rose Hill",
+      "score": 8.5,
+      "resyId": "587",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/atoboy",
+      "verifiedTitle": "ATOBOY",
+      "verifiedAddress": "43 E 28th St,, New York, NY, 10016"
+    },
+    {
+      "name": "Cucina Alba",
+      "city": "New York, NY",
+      "neighborhood": "Chelsea",
+      "score": 8.5,
+      "resyId": "64842",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/cucina-alba",
+      "verifiedTitle": "Cucina Alba",
+      "verifiedAddress": "511 W 18th St, New York, NY, 10011"
+    },
+    {
+      "name": "estiatorio Milos",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.5,
+      "resyId": "96391",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/estiatorio-milos-midtown",
+      "verifiedTitle": "estiatorio Milos Midtown",
+      "verifiedAddress": "125 West 55th Street, New York, NY, 10019"
+    },
+    {
+      "name": "Golden Diner",
+      "city": "New York, NY",
+      "neighborhood": "Two Bridges",
+      "score": 8.5,
+      "resyId": "9520",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/golden-diner",
+      "verifiedTitle": "Golden Diner",
+      "verifiedAddress": "123 Madison St, New York, NY, 10002"
+    },
+    {
+      "name": "Gurume",
+      "city": "New York, NY",
+      "neighborhood": "Hell's Kitchen",
+      "score": 8.5,
+      "resyId": "66988",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/gurume",
+      "verifiedTitle": "Gurumé",
+      "verifiedAddress": "313 West 46th St, New York, NY, 10036"
+    },
+    {
+      "name": "Keens Steakhouse",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.5,
+      "resyId": "3413",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/keens-steakhouse",
+      "verifiedTitle": "Keens Steakhouse",
+      "verifiedAddress": "72 W 36th St, New York, NY, 10018"
+    },
+    {
+      "name": "Izakaya MEW",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 8.456451612903226,
+      "resyId": "30189",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/izakaya-mew",
+      "verifiedTitle": "Izakaya MEW",
+      "verifiedAddress": "53 W 35th St, Basement, Manhattan, NY, 10001"
+    },
+    {
+      "name": "Cafe Mado",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.4,
+      "resyId": "81909",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/cafe-mado",
+      "verifiedTitle": "Cafe Mado",
+      "verifiedAddress": "791 Washington Ave, Brooklyn, NY, 11238"
+    },
+    {
+      "name": "Chinese Tuxedo",
+      "city": "New York, NY",
+      "neighborhood": "Chinatown, Manhattan",
+      "score": 8.4,
+      "resyId": "818",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/chinese-tuxedo",
+      "verifiedTitle": "Chinese Tuxedo",
+      "verifiedAddress": "5 Doyers Street, New York, NY, 10013"
+    },
+    {
+      "name": "Hangawi",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.4,
+      "resyId": "1440",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/hangawi",
+      "verifiedTitle": "Hangawi",
+      "verifiedAddress": "12 E 32nd St, New York, NY, 10016"
+    },
+    {
+      "name": "Raf's",
+      "city": "New York, NY",
+      "neighborhood": "NoHo",
+      "score": 8.4,
+      "resyId": "65679",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/rafs",
+      "verifiedTitle": "Raf's",
+      "verifiedAddress": "290 Elizabeth St, New York, NY, 10012"
+    },
+    {
+      "name": "SourAji",
+      "city": "New York, NY",
+      "neighborhood": "Alphabet City",
+      "score": 8.4,
+      "resyId": "82542",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/souraji",
+      "verifiedTitle": "SourAji",
+      "verifiedAddress": "23 Ave B, New York, NY, 10009"
+    },
+    {
+      "name": "8282",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side",
+      "score": 8.3,
+      "resyId": "54395",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/8282",
+      "verifiedTitle": "8282",
+      "verifiedAddress": "84 Stanton St, New York, NY, 10002"
+    },
+    {
+      "name": "Barbuto",
+      "city": "New York, NY",
+      "neighborhood": "West Village",
+      "score": 8.3,
+      "resyId": "9649",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/barbuto",
+      "verifiedTitle": "Barbuto",
+      "verifiedAddress": "113 Horatio Street, New York, NY, 10014"
+    },
+    {
+      "name": "Cafe China",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.3,
+      "resyId": "59237",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/cafe-china",
+      "verifiedTitle": "Café China",
+      "verifiedAddress": "59 West 37th Street, New York, NY, 10018"
+    },
+    {
+      "name": "Chi Restaurant",
+      "city": "New York, NY",
+      "neighborhood": "Garment District",
+      "score": 8.3,
+      "resyId": "68047",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/chi-restaurant",
+      "verifiedTitle": "CHI Restaurant",
+      "verifiedAddress": "494 9th Ave, New York, NY, 10018"
+    },
+    {
+      "name": "KJUN",
+      "city": "New York, NY",
+      "neighborhood": "Murray Hill",
+      "score": 8.3,
+      "resyId": "77526",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/kjun",
+      "verifiedTitle": "KJUN",
+      "verifiedAddress": "154 E 39th St, New York, NY, 10016"
+    },
+    {
+      "name": "Pinch Chinese",
+      "city": "New York, NY",
+      "neighborhood": "SoHo",
+      "score": 8.3,
+      "resyId": "987",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/pinch-chinese",
+      "verifiedTitle": "Pinch Chinese",
+      "verifiedAddress": "177 Prince St, New York, NY, 10012"
+    },
+    {
+      "name": "Sake No Hana",
+      "city": "New York, NY",
+      "neighborhood": "Bowery",
+      "score": 8.3,
+      "resyId": "82023",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sake-no-hana",
+      "verifiedTitle": "Sake No Hana",
+      "verifiedAddress": "145 Bowery, New York, NY, 10002"
+    },
+    {
+      "name": "Vert Frais",
+      "city": "New York, NY",
+      "neighborhood": "Long Island City",
+      "score": 8.3,
+      "resyId": "72264",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/vert-frais",
+      "verifiedTitle": "Vert Frais",
+      "verifiedAddress": "43-10 Crescent St, Long Island City, NY, 11101"
+    },
+    {
+      "name": "87 Ludlow",
+      "city": "New York, NY",
+      "neighborhood": "Lower East Side",
+      "score": 8.2,
+      "resyId": "74534",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/87-ludlow",
+      "verifiedTitle": "87 Ludlow",
+      "verifiedAddress": "87 Ludlow St, New York, NY, 10002"
+    },
+    {
+      "name": "DOMODOMO",
+      "city": "New York, NY",
+      "neighborhood": "South Village",
+      "score": 8.2,
+      "resyId": "43111",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/domodomo-new-york",
+      "verifiedTitle": "DOMODOMO New York",
+      "verifiedAddress": "140 W Houston St, New York, NY, 10012"
+    },
+    {
+      "name": "Manhatto",
+      "city": "New York, NY",
+      "neighborhood": "Hell's Kitchen",
+      "score": 8.2,
+      "resyId": "93560",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/manhatto",
+      "verifiedTitle": "Manhatto",
+      "verifiedAddress": "783 9th Avenue, New York, NY, 10019"
+    },
+    {
+      "name": "Bird Dog",
+      "city": "New York, NY",
+      "neighborhood": "West Village",
+      "score": 8.1,
+      "resyId": "55553",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/bird-dog-ny",
+      "verifiedTitle": "Bird Dog NY",
+      "verifiedAddress": "525 Hudson St, New York, NY, 10014"
+    },
+    {
+      "name": "Falansai",
+      "city": "New York, NY",
+      "neighborhood": "Greenpoint",
+      "score": 8.1,
+      "resyId": "93736",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/falansai",
+      "verifiedTitle": "Falansai",
+      "verifiedAddress": "120 Norman Ave, Brooklyn, NY, 11222"
+    },
+    {
+      "name": "Hanoi House",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 8.1,
+      "resyId": "4272",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/hanoi-house",
+      "verifiedTitle": "Hanoi House",
+      "verifiedAddress": "119 St Marks Pl, New York, NY, 10009"
+    },
+    {
+      "name": "KOMENORI",
+      "city": "New York, NY",
+      "neighborhood": "Park Slope",
+      "score": 8.1,
+      "resyId": "97966",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/komenori",
+      "verifiedTitle": "KOMENORI",
+      "verifiedAddress": "397 5th Ave, Brooklyn, NY, 11215"
+    },
+    {
+      "name": "Rule of Thirds",
+      "city": "New York, NY",
+      "neighborhood": "Greenpoint",
+      "score": 8.1,
+      "resyId": "6012",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/rule-of-thirds",
+      "verifiedTitle": "Rule of Thirds",
+      "verifiedAddress": "171 Banker Street, Brooklyn, NY, 11222"
+    },
+    {
+      "name": "Don Don Korean BBQ",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8,
+      "resyId": "74577",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/don-don",
+      "verifiedTitle": "Don Don",
+      "verifiedAddress": "37 West 43rd St, New York, NY, 10036"
+    },
+    {
+      "name": "MONO+MONO",
+      "city": "New York, NY",
+      "neighborhood": "Bowery",
+      "score": 8,
+      "resyId": "59569",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/mono-and-mono",
+      "verifiedTitle": "Mono + Mono",
+      "verifiedAddress": "116 E 4th St, New York, NY, 10003"
+    },
+    {
+      "name": "NARI",
+      "city": "New York, NY",
+      "neighborhood": "Midtown West",
+      "score": 8,
+      "resyId": "82248",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/nari-ny",
+      "verifiedTitle": "Nari",
+      "verifiedAddress": "43 W 54th St, New York, NY, 10019"
+    },
+    {
+      "name": "KUUN",
+      "city": "New York, NY",
+      "neighborhood": "Downtown Brooklyn, Brooklyn",
+      "score": 9.7,
+      "resyId": "53356",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/kuun",
+      "verifiedTitle": "KUUN",
+      "verifiedAddress": "290 Livingston St, Brooklyn, NY, 11217"
+    },
+    {
+      "name": "OBAO",
+      "city": "New York, NY",
+      "neighborhood": "Hell's Kitchen, Manhattan",
+      "score": 9.5,
+      "resyId": "59701",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/obao",
+      "verifiedTitle": "Obao - Hell's Kitchen",
+      "verifiedAddress": "647 9th Avenue, New York, NY, 10036"
+    },
+    {
+      "name": "NUBIANI",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 9.4,
+      "resyId": "60933",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/nubiani",
+      "verifiedTitle": "NUBIANI (Koreatown)",
+      "verifiedAddress": "315 5th Ave, New York, NY, 10016"
+    },
+    {
+      "name": "Tatiana",
+      "city": "New York, NY",
+      "neighborhood": "Lincoln Square",
+      "score": 9.4,
+      "resyId": "65452",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/tatiana",
+      "verifiedTitle": "TATIANA, By Kwame Onwuachi",
+      "verifiedAddress": "10 Lincoln Center Plaza, New York, NY, 10023"
+    },
+    {
+      "name": "konban NYC",
+      "city": "New York, NY",
+      "neighborhood": "Chelsea",
+      "score": 9.1,
+      "resyId": "74850",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/konban",
+      "verifiedTitle": "Konban",
+      "verifiedAddress": "311 W 17th St, New York, NY, 10011"
+    },
+    {
+      "name": "Lucali",
+      "city": "New York, NY",
+      "neighborhood": "Carroll Gardens",
+      "score": 9.1,
+      "resyId": "54876",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/lucali-ny",
+      "verifiedTitle": "Lucali NY",
+      "verifiedAddress": "575 Henry St, Brooklyn, NY, 11231"
+    },
+    {
+      "name": "Penny",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 9.1,
+      "resyId": "79460",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/penny",
+      "verifiedTitle": "Penny",
+      "verifiedAddress": "90 E 10th St, New York, NY, 10003"
+    },
+    {
+      "name": "Kono",
+      "city": "New York, NY",
+      "neighborhood": "Chinatown, Manhattan",
+      "score": 9,
+      "resyId": "58459",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/kono",
+      "verifiedTitle": "Kono",
+      "verifiedAddress": "46 Bowery, New York, NY, 10013"
+    },
+    {
+      "name": "The Grill",
+      "city": "New York, NY",
+      "neighborhood": "Midtown East",
+      "score": 9,
+      "resyId": "10389",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/the-grill-ny",
+      "verifiedTitle": "THE GRILL",
+      "verifiedAddress": "99 E 52nd St, New York, NY, 10022"
+    },
+    {
+      "name": "SUKH",
+      "city": "New York, NY",
+      "neighborhood": "Fort Greene",
+      "score": 8.9,
+      "resyId": "79764",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sukh-thai",
+      "verifiedTitle": "Sukh Thai",
+      "verifiedAddress": "723 Fulton St, Brooklyn, NY, 11217"
+    },
+    {
+      "name": "Angel",
+      "city": "New York, NY",
+      "neighborhood": "Jackson Heights",
+      "score": 8.7,
+      "resyId": "91940",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/angel-indian-restaurant-ny",
+      "verifiedTitle": "Angel Indian Restaurant",
+      "verifiedAddress": "75-18 37th Ave, Queens, NY, 11372"
+    },
+    {
+      "name": "Marea",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.7,
+      "resyId": "10719",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/marea",
+      "verifiedTitle": "Marea",
+      "verifiedAddress": "240 Central Park South, New York, NY, 10019"
+    },
+    {
+      "name": "Martiny's",
+      "city": "New York, NY",
+      "neighborhood": "Union Square",
+      "score": 8.7,
+      "resyId": "60243",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/martinys",
+      "verifiedTitle": "Martiny's",
+      "verifiedAddress": "121 E 17th St, New York, NY, 10003"
+    },
+    {
+      "name": "Ozakaya",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.7,
+      "resyId": "60962",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/ozakaya",
+      "verifiedTitle": "Ozakaya",
+      "verifiedAddress": "635 Vanderbilt Ave, Brooklyn, NY, 11238"
+    },
+    {
+      "name": "Corima",
+      "city": "New York, NY",
+      "neighborhood": "Chinatown, Manhattan",
+      "score": 8.6,
+      "resyId": "74270",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/corima",
+      "verifiedTitle": "Corima",
+      "verifiedAddress": "3 Allen St, New York, NY, 10002"
+    },
+    {
+      "name": "Amarena",
+      "city": "New York, NY",
+      "neighborhood": "Upper East Side",
+      "score": 8.5,
+      "resyId": "77403",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/amarena",
+      "verifiedTitle": "Amarena",
+      "verifiedAddress": "151 East 82nd St, New York, NY, 10028"
+    },
+    {
+      "name": "Junoon",
+      "city": "New York, NY",
+      "neighborhood": "Flatiron",
+      "score": 8.5,
+      "resyId": "73231",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/junoon",
+      "verifiedTitle": "Junoon",
+      "verifiedAddress": "19 W 24th St, New York, NY, 10010"
+    },
+    {
+      "name": "Blue Willow",
+      "city": "New York, NY",
+      "neighborhood": "Midtown West",
+      "score": 8.3,
+      "resyId": "49718",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/blue-willow",
+      "verifiedTitle": "Blue Willow 夜来湘",
+      "verifiedAddress": "40 W 56th St, New York, NY, 10019"
+    },
+    {
+      "name": "Ren",
+      "city": "New York, NY",
+      "neighborhood": "Williamsburg",
+      "score": 8.1,
+      "resyId": "73655",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/ren",
+      "verifiedTitle": "REN",
+      "verifiedAddress": "1571 McDonald Ave, Brooklyn, NY, 11230"
+    },
+    {
+      "name": "Mountain House",
+      "city": "New York, NY",
+      "neighborhood": "Flushing",
+      "score": 8.8,
+      "resyId": "92882",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/szechuan-mountain-house-flushing",
+      "verifiedTitle": "Szechuan Mountain House Flushing",
+      "verifiedAddress": "39-16 Prince St, Queens, NY, 11354"
+    },
+    {
+      "name": "Sushi Hayashi",
+      "city": "New York, NY",
+      "neighborhood": "Midtown East",
+      "score": 8.4,
+      "resyId": "73246",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/sushi-hayashi-midtown",
+      "verifiedTitle": "Sushi Hayashi Midtown",
+      "verifiedAddress": "355 E 50th St, New York, NY, 10022"
+    },
+    {
+      "name": "Mali Gramercy",
+      "city": "New York, NY",
+      "neighborhood": "Gramercy Park",
+      "score": 8.2,
+      "resyId": "60928",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/malii-gramercy",
+      "verifiedTitle": "Malii Gramercy",
+      "verifiedAddress": "391 2nd Ave, New York, NY, 10010"
+    },
+    {
+      "name": "Mala Project",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.1,
+      "resyId": "54299",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/mala-project",
+      "verifiedTitle": "MáLà Project Midtown East",
+      "verifiedAddress": "245 E 53rd St, New York, NY, 10022"
+    },
+    {
+      "name": "Tsuru Ton Tan",
+      "city": "New York, NY",
+      "neighborhood": "Diamond District, Manhattan",
+      "score": 9.6,
+      "resyId": "2490",
+      "resyUrl": "https://resy.com/cities/new-york-ny/venues/tsurutontan-midtown",
+      "verifiedTitle": "Tsurutontan Midtown",
+      "verifiedAddress": "64 W 48th St, New York, NY, 10036"
+    }
+  ],
+  "opentable": [
+    {
+      "name": "886",
+      "city": "New York, NY",
+      "neighborhood": "East Village, Manhattan",
+      "score": 9.6,
+      "openTableUrl": "https://www.opentable.com/r/886-new-york",
+      "verifiedTitle": "886",
+      "verifiedAddress": "26 Saint Marks Pl, New York, NY 10003"
+    },
+    {
+      "name": "San Marzano",
+      "city": "New York, NY",
+      "neighborhood": "East Village, Manhattan",
+      "score": 9.6,
+      "openTableUrl": "https://www.opentable.com/r/san-marzano-pasta-fresca-new-york",
+      "verifiedTitle": "San Marzano",
+      "verifiedAddress": "117 2nd Ave, (between 6th Street & 7th Street), New York, NY 10003"
+    },
+    {
+      "name": "Pranakhon",
+      "city": "New York, NY",
+      "neighborhood": "Greenwich Village",
+      "score": 9.5,
+      "openTableUrl": "https://www.opentable.com/r/pranakhon-new-york",
+      "verifiedTitle": "Pranakhon",
+      "verifiedAddress": "88 University Pl, New York, NY 10003-4513"
+    },
+    {
+      "name": "HOWOO",
+      "city": "New York, NY",
+      "neighborhood": "Midtown South",
+      "score": 9.3,
+      "openTableUrl": "https://www.opentable.com/r/howoo-new-york",
+      "verifiedTitle": "HOWOO",
+      "verifiedAddress": "5 E 31st St, New York, NY 10016"
+    },
+    {
+      "name": "Don Angie",
+      "city": "New York, NY",
+      "neighborhood": "West Village",
+      "score": 9.2,
+      "openTableUrl": "https://www.opentable.com/r/don-angie-new-york",
+      "verifiedTitle": "Don Angie",
+      "verifiedAddress": "103 Greenwich Ave, New York, NY 10014-1914"
+    },
+    {
+      "name": "Le Veau d'Or",
+      "city": "New York, NY",
+      "neighborhood": "Lenox Hill",
+      "score": 9.2,
+      "openTableUrl": "https://www.opentable.com/r/le-veau-dor-new-york",
+      "verifiedTitle": "Le Veau d'Or",
+      "verifiedAddress": "129 E 60th St, New York, NY 10022"
+    },
+    {
+      "name": "Kaew Jao Jorm",
+      "city": "New York, NY",
+      "neighborhood": "Southside",
+      "score": 9.1,
+      "openTableUrl": "https://www.opentable.com/r/kaew-jao-jorm-brooklyn",
+      "verifiedTitle": "Kaew Jao Jorm",
+      "verifiedAddress": "800 Grand St, Brooklyn, NY 11211"
+    },
+    {
+      "name": "Piccola Cucina Estiatorio",
+      "city": "New York, NY",
+      "neighborhood": "SoHo",
+      "score": 9.1,
+      "openTableUrl": "https://www.opentable.com/r/piccola-cucina-estiatorio-reservations-newyork",
+      "verifiedTitle": "Piccola Cucina Estiatorio",
+      "verifiedAddress": "75 Thompson St, New York, NY 10012-4345"
+    },
+    {
+      "name": "Thai Villa",
+      "city": "New York, NY",
+      "neighborhood": "Flatiron",
+      "score": 8.9,
+      "openTableUrl": "https://www.opentable.com/r/thai-villa-new-york",
+      "verifiedTitle": "Thai Villa",
+      "verifiedAddress": "5 E 19th St, G Floor, New York, NY 10003-1107"
+    },
+    {
+      "name": "Soothr",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 8.88225806451613,
+      "openTableUrl": "https://www.opentable.com/r/soothr-new-york",
+      "verifiedTitle": "Soothr East Village",
+      "verifiedAddress": "204 E 13th St, New York, NY 10003-5684"
+    },
+    {
+      "name": "Twin Tails",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.8,
+      "openTableUrl": "https://www.opentable.com/r/twin-tails-new-york",
+      "verifiedTitle": "Twin Tails",
+      "verifiedAddress": "10 Columbus Cir, New York, NY 10019"
+    },
+    {
+      "name": "Gramercy Tavern",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.7,
+      "openTableUrl": "https://www.opentable.com/r/gramercy-tavern-reservations-new-york",
+      "verifiedTitle": "The Dining Room at Gramercy Tavern",
+      "verifiedAddress": "42 E. 20th St, New York, NY 10003"
+    },
+    {
+      "name": "Hawksmoor NYC",
+      "city": "New York, NY",
+      "neighborhood": "Flatiron",
+      "score": 8.7,
+      "openTableUrl": "https://www.opentable.com/r/hawksmoor-new-york",
+      "verifiedTitle": "Hawksmoor NYC",
+      "verifiedAddress": "109 E 22nd St, New York, NY 10010"
+    },
+    {
+      "name": "estiatorio Milos",
+      "city": "New York, NY",
+      "neighborhood": "Midtown",
+      "score": 8.5,
+      "openTableUrl": "https://www.opentable.com/r/estiatorio-milos-midtown-new-york-2",
+      "verifiedTitle": "Estiatorio Milos – Midtown New York",
+      "verifiedAddress": "125 West 55th Street, New York, NY 10019"
+    },
+    {
+      "name": "Hungry Thirsty",
+      "city": "New York, NY",
+      "neighborhood": "Brooklyn",
+      "score": 8.5,
+      "openTableUrl": "https://www.opentable.com/r/hungry-thirsty-brooklyn",
+      "verifiedTitle": "Hungry Thirsty",
+      "verifiedAddress": "407 Smith St, Brooklyn, NY 11231-4520"
+    },
+    {
+      "name": "Ma-de",
+      "city": "New York, NY",
+      "neighborhood": "Nolita",
+      "score": 8.5,
+      "openTableUrl": "https://www.opentable.com/r/ma-de-new-york",
+      "verifiedTitle": "Ma-Dé",
+      "verifiedAddress": "22 Spring St, New York, NY 10012-4142"
+    },
+    {
+      "name": "Sunn's",
+      "city": "New York, NY",
+      "neighborhood": "Chinatown, Manhattan",
+      "score": 8.5,
+      "openTableUrl": "https://www.opentable.com/r/sunns-new-york",
+      "verifiedTitle": "Sunn's",
+      "verifiedAddress": "139 Division St, New York, NY 10002-6128"
+    },
+    {
+      "name": "Wayan",
+      "city": "New York, NY",
+      "neighborhood": "Nolita",
+      "score": 8.5,
+      "openTableUrl": "https://www.opentable.com/r/wayan-nyc-new-york",
+      "verifiedTitle": "Wayan NYC",
+      "verifiedAddress": "20 Spring St, New York, NY 10012-4135"
+    },
+    {
+      "name": "Nami Nori",
+      "city": "New York, NY",
+      "neighborhood": "West Village",
+      "score": 8.4,
+      "openTableUrl": "https://www.opentable.com/r/nami-nori-west-village-new-york",
+      "verifiedTitle": "Nami Nori West Village",
+      "verifiedAddress": "33 Carmine St, New York, NY 10014"
+    },
+    {
+      "name": "Raf's",
+      "city": "New York, NY",
+      "neighborhood": "NoHo",
+      "score": 8.4,
+      "openTableUrl": "https://www.opentable.com/r/rafs-new-york",
+      "verifiedTitle": "Raf's",
+      "verifiedAddress": "290 Elizabeth St, New York, NY 10012-2833"
+    },
+    {
+      "name": "Momofuku Noodle Bar",
+      "city": "New York, NY",
+      "neighborhood": "East Village",
+      "score": 8.3,
+      "openTableUrl": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-reservations-new-york-2",
+      "verifiedTitle": "Momofuku Noodle Bar - East Village",
+      "verifiedAddress": "171 1st Ave., New York, NY 10003-2949"
+    },
+    {
+      "name": "Sake No Hana",
+      "city": "New York, NY",
+      "neighborhood": "Bowery",
+      "score": 8.3,
+      "openTableUrl": "https://www.opentable.com/r/sake-no-hana-new-york",
+      "verifiedTitle": "Sake No Hana",
+      "verifiedAddress": "145 Bowery, New York, NY 10002-4906"
+    },
+    {
+      "name": "Sozai",
+      "city": "New York, NY",
+      "neighborhood": "Little Brazil",
+      "score": 8.2,
+      "openTableUrl": "https://www.opentable.com/r/sozai-japanese-izakaya-ramen-new-york",
+      "verifiedTitle": "Sozai (Japanese Izakaya Ramen)",
+      "verifiedAddress": "19 W 45th St, New York, NY 10036"
+    },
+    {
+      "name": "La Pecora Bianca",
+      "city": "New York, NY",
+      "neighborhood": "Upper West Side",
+      "score": 9.1,
+      "openTableUrl": "https://www.opentable.com/r/la-pecora-bianca-uws-new-york",
+      "verifiedTitle": "La Pecora Bianca - UWS",
+      "verifiedAddress": "359 Columbus Ave, New York, NY 10023"
+    },
+    {
+      "name": "Win Son",
+      "city": "New York, NY",
+      "neighborhood": "Southside",
+      "score": 8.4,
+      "openTableUrl": "https://www.opentable.com/r/win-son-brooklyn",
+      "verifiedTitle": "Win Son",
+      "verifiedAddress": "159 Graham Ave, Brooklyn, NY 11206"
+    },
+    {
+      "name": "Musafer",
+      "city": "New York, NY",
+      "neighborhood": "Tribeca",
+      "score": 9.3,
+      "openTableUrl": "https://www.opentable.com/r/musaafer-new-york-new-york-city",
+      "verifiedTitle": "Musaafer - New York",
+      "verifiedAddress": "133 Duane Street, New York, NY 10013"
+    }
+  ],
+  "alternates": [
+    {
+      "name": "Raku",
+      "neighborhood": "SoHo, Manhattan",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/rakusoho",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Raku",
+      "neighborhood": "East Village, Manhattan",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/rakueastvillage",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Sushi Sho",
+      "neighborhood": "Midtown",
+      "provider": "Tock",
+      "url": "https://www.exploretock.com/sushi-sho-nyc/search",
+      "note": "Book the NYC omakase directly on Tock."
+    },
+    {
+      "name": "The Corner Store",
+      "neighborhood": "SoHo",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/thecornerstore",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "YOSHINO",
+      "neighborhood": "NoHo",
+      "provider": "Tock",
+      "url": "https://www.exploretock.com/yoshinonewyork",
+      "note": "Releases daily at noon ET, 30 days ahead."
+    },
+    {
+      "name": "Sushi by Scratch",
+      "neighborhood": "Flatiron",
+      "provider": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/sushibyscratchnyc/reservations/create/search/",
+      "note": "NYC reservations through SevenRooms."
+    },
+    {
+      "name": "Chez Fifi",
+      "neighborhood": "Lenox Hill",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/chezfifi",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Le French Diner",
+      "neighborhood": "Lower East Side",
+      "provider": "Tock",
+      "url": "https://www.exploretock.com/lefrenchdiner/search",
+      "note": "Direct Tock reservations."
+    },
+    {
+      "name": "Semma",
+      "neighborhood": "West Village",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/semma",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Sushi Noz",
+      "neighborhood": "Upper East Side",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/sushinoznyc",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Adda",
+      "neighborhood": "East Village",
+      "provider": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/adda/reservations/create/search/",
+      "note": "Direct SevenRooms reservations."
+    },
+    {
+      "name": "Ci Siamo",
+      "neighborhood": "Chelsea",
+      "provider": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/cisiamo/reservations/create/search",
+      "note": "Direct SevenRooms reservations."
+    },
+    {
+      "name": "Naks",
+      "neighborhood": "East Village",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/naks",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Anba",
+      "neighborhood": "Lower East Side",
+      "provider": "Tock",
+      "url": "https://www.exploretock.com/anba-new-york/",
+      "note": "Direct Tock reservations."
+    },
+    {
+      "name": "Sartiano's",
+      "neighborhood": "SoHo",
+      "provider": "DoorDash Reservations",
+      "url": "https://www.doordash.com/reservations/r/sartianosnewyork",
+      "note": "Live reservations powered by SevenRooms."
+    },
+    {
+      "name": "Agi's Counter",
+      "neighborhood": "Brooklyn",
+      "provider": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/agis-counter",
+      "note": "Brunch and dinner reservations; other services are walk-in."
+    },
+    {
+      "name": "uluh",
+      "neighborhood": "East Village",
+      "provider": "Yelp Reservations",
+      "url": "https://www.yelp.com/biz/uluh-new-york",
+      "note": "Weekday reservations through 6 PM; weekends are walk-in only."
+    },
+    {
+      "name": "Bahari Estiatorio",
+      "neighborhood": "Astoria",
+      "provider": "Direct",
+      "url": "https://www.bahariestiatorio.com/reservations",
+      "note": "Use the restaurant's direct reservation page."
+    },
+    {
+      "name": "Mikiya Wagyu Shabu",
+      "neighborhood": "Flushing",
+      "provider": "Direct",
+      "url": "https://mikiyashabu.com/project/new-york-flushing/",
+      "note": "Use the Flushing restaurant's direct page."
+    }
+  ],
+  "guidance": [
+    {
+      "name": "SUGARFISH",
+      "neighborhood": "Midtown East",
+      "status": "walk_in",
+      "url": "https://sugarfishsushi.com/locations/midtown-east/",
+      "note": "No reservations. First come, first served."
+    },
+    {
+      "name": "Breakfast by Salt's Cure",
+      "neighborhood": "West Village",
+      "status": "walk_in",
+      "url": "https://www.breakfastbysaltscure.com/faqs1",
+      "note": "Walk-in only; counter service."
+    },
+    {
+      "name": "Tomi Jazz",
+      "neighborhood": "Midtown East",
+      "status": "walk_in",
+      "url": "https://www.tomijazz.com/contact/",
+      "note": "No reservations. First come, first served."
+    }
+  ]
+}
